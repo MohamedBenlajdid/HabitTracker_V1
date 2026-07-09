@@ -1,0 +1,55 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.LoginWindow"
+        Title="HabitTracker - Login"
+        SizeToContent="WidthAndHeight"
+        Background="Transparent"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Background="#F5F7FA">
+        <Border Width="360" Padding="35" CornerRadius="20" Background="White"
+                HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel Spacing="20">
+                <!-- Logo / Title -->
+                <TextBlock Text="🌱" FontSize="55" HorizontalAlignment="Center"/>
+                <TextBlock Text="HabitTracker" FontSize="30" FontWeight="Bold"
+                           HorizontalAlignment="Center"/>
+                <TextBlock Text="Build better habits every day" FontSize="14"
+                           Foreground="Gray" HorizontalAlignment="Center"/>
+
+                <!-- Email -->
+                <StackPanel Spacing="5">
+                    <TextBlock Text="Email" FontWeight="SemiBold"/>
+                    <TextBox Name="txtEmail" PlaceholderText="Enter your email" Height="40"/>
+                </StackPanel>
+
+                <!-- Password -->
+                <StackPanel Spacing="5">
+                    <TextBlock Text="Password" FontWeight="SemiBold"/>
+                    <TextBox Name="txtPassword" PlaceholderText="Enter your password"
+                             PasswordChar="●" Height="40"/>
+                </StackPanel>
+
+                <!-- Remember Me (optional) -->
+                <CheckBox Name="chkRememberMe" Content="Remember me"/>
+
+                <!-- Error message -->
+                <TextBlock Name="lblError"
+                           Foreground="Red"
+                           IsVisible="False"
+                           TextWrapping="Wrap"/>
+
+                <!-- Login Button -->
+                <Button Content="Login" Height="45" FontSize="16" CornerRadius="10"
+                        Click="btnLogin_Click"/>
+
+                <!-- Register link -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="5">
+                    <TextBlock Text="Don't have an account?" Foreground="Gray"/>
+                    <Button Content="Create one" Background="Transparent"
+                            Click="btnRegister_Click"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

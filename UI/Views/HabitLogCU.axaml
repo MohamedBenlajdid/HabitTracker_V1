@@ -1,0 +1,88 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.Views.HabitLogCU"
+        x:CompileBindings="False"   
+        Title="Daily Habit Log"
+        Width="650"
+        Height="500"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+    <Grid Margin="20"
+          RowDefinitions="Auto, Auto, Auto, *">
+
+        <!-- Top panel: Username & Date -->
+        <StackPanel Grid.Row="0"
+                    Orientation="Horizontal"
+                    Spacing="20"
+                    Margin="0,0,0,15">
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <TextBlock Text="User:" FontWeight="Bold"/>
+                <TextBlock x:Name="txtUsername" Text=""/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <TextBlock Text="Date:" FontWeight="Bold"/>
+                <TextBlock x:Name="txtDate" Text=""/>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- Error message -->
+        <TextBlock Grid.Row="1"
+                   x:Name="lblError"
+                   Foreground="Red"
+                   TextWrapping="Wrap"
+                   IsVisible="False"
+                   Margin="0,0,0,10"/>
+
+        <!-- Header row -->
+        <Grid Grid.Row="2"
+              ColumnDefinitions="50, *, 80, *"
+              Margin="0,0,0,5">
+            <TextBlock Grid.Column="0" Text="ID" FontWeight="Bold"/>
+            <TextBlock Grid.Column="1" Text="Habit" FontWeight="Bold"/>
+            <TextBlock Grid.Column="2" Text="Done?" FontWeight="Bold"/>
+            <TextBlock Grid.Column="3" Text="Notes" FontWeight="Bold"/>
+        </Grid>
+
+        <!-- Habit rows table -->
+        <ScrollViewer Grid.Row="3">
+            <ItemsControl x:Name="itemsControl">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Grid ColumnDefinitions="50, *, 80, *"
+                              Margin="0,2">
+                            <TextBlock Grid.Column="0"
+                                       Text="{Binding HabitID}"
+                                       VerticalAlignment="Center"/>
+                            <TextBlock Grid.Column="1"
+                                       Text="{Binding HabitName}"
+                                       VerticalAlignment="Center"/>
+                            <CheckBox Grid.Column="2"
+                                      IsChecked="{Binding IsCompleted}"
+                                      VerticalAlignment="Center"/>
+                            <TextBox Grid.Column="3"
+                                     Text="{Binding Notes}"
+                                     Watermark="Optional note"
+                                     VerticalAlignment="Center"/>
+                        </Grid>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="4"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Spacing="10"
+                    Margin="0,15,0,0">
+            <Button Content="Save"
+                    Width="90"
+                    Click="Save_Click"/>
+            <Button Content="Cancel"
+                    Width="90"
+                    Click="Cancel_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Window>

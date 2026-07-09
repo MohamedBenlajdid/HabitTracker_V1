@@ -1,0 +1,51 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.Views.HabitCU"
+        Title="Habit"
+        Width="460"
+        Height="560"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+    <Grid Margin="20"
+          RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto">
+
+        <!-- Name -->
+        <TextBlock Grid.Row="0" Text="Name" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="1" x:Name="txtName" Watermark="e.g. Morning Run" Margin="0,0,0,15"/>
+
+        <!-- Target Per Week -->
+        <TextBlock Grid.Row="2" Text="Target Per Week" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="3" x:Name="txtTargetPerWeek" Watermark="e.g. 5" Margin="0,0,0,15"/>
+
+        <!-- Target Per Day -->
+        <TextBlock Grid.Row="4" Text="Target Per Day" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="5" x:Name="txtTargetPerDay" Watermark="e.g. 1 (optional)" Margin="0,0,0,15"/>
+
+        <!-- Reminder Time -->
+        <TextBlock Grid.Row="6" Text="Reminder Time (HH:mm)" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="7" x:Name="txtReminderTime" Watermark="08:00" Margin="0,0,0,15"/>
+
+        <!-- Description -->
+        <TextBlock Grid.Row="8" Text="Description" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="9" x:Name="txtDescription" Watermark="Optional notes..." Margin="0,0,0,15"/>
+
+        <!-- Is Archived -->
+        <CheckBox Grid.Row="10" x:Name="chkArchived" Content="Archived" Margin="0,0,0,15"/>
+
+        <!-- Category (via HabitCategoryF) -->
+        <StackPanel Grid.Row="11" Orientation="Horizontal" Spacing="10" Margin="0,0,0,15">
+            <Button Content="Pick Category" Width="120" Click="PickCategory_Click"/>
+            <TextBlock x:Name="lblCategoryName" VerticalAlignment="Center" Text="No category" FontStyle="Italic"/>
+        </StackPanel>
+
+        <!-- Error -->
+        <TextBlock Grid.Row="12" x:Name="lblError" Foreground="Red" TextWrapping="Wrap" IsVisible="False" Margin="0,0,0,15"/>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="13" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10">
+            <Button Content="Save" Width="90" Click="Save_Click"/>
+            <Button Content="Cancel" Width="90" Click="Cancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

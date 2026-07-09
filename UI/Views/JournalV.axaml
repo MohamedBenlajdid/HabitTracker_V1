@@ -1,0 +1,61 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="HabitTracker.UI.Windows.JournalV"
+        Title="Journal Entry Viewer"
+        Width="500" Height="480"
+        WindowStartupLocation="CenterOwner">
+    <Grid RowDefinitions="Auto,*,Auto" Margin="15">
+        <!-- Header -->
+        <TextBlock Text="Journal Entry Details" FontSize="16" FontWeight="Bold"
+                   Grid.Row="0" Margin="0,0,0,15" />
+
+        <!-- Fields (2-column grid) -->
+        <Grid Grid.Row="1" ColumnDefinitions="100,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto"
+              RowSpacing="8">
+            <!-- Entry ID -->
+            <TextBlock Text="Entry ID:" VerticalAlignment="Center" Grid.Row="0" Grid.Column="0" />
+            <TextBox x:Name="txtEntryId" IsReadOnly="True" Grid.Row="0" Grid.Column="1" />
+
+            <!-- User ID -->
+            <TextBlock Text="User ID:" VerticalAlignment="Center" Grid.Row="1" Grid.Column="0" />
+            <TextBox x:Name="txtUserId" IsReadOnly="True" Grid.Row="1" Grid.Column="1" />
+
+            <!-- Entry Date -->
+            <TextBlock Text="Date:" VerticalAlignment="Center" Grid.Row="2" Grid.Column="0" />
+            <TextBox x:Name="txtEntryDate" IsReadOnly="True" Grid.Row="2" Grid.Column="1" />
+
+            <!-- Mood -->
+            <TextBlock Text="Mood:" VerticalAlignment="Center" Grid.Row="3" Grid.Column="0" />
+            <TextBox x:Name="txtMood" IsReadOnly="True" Grid.Row="3" Grid.Column="1" />
+
+            <!-- Title -->
+            <TextBlock Text="Title:" VerticalAlignment="Center" Grid.Row="4" Grid.Column="0" />
+            <TextBox x:Name="txtTitle" IsReadOnly="True" Grid.Row="4" Grid.Column="1" />
+
+            <!-- Content -->
+            <TextBlock Text="Content:" VerticalAlignment="Center" Grid.Row="5" Grid.Column="0" />
+            <TextBox x:Name="txtContent" IsReadOnly="True" TextWrapping="Wrap" AcceptsReturn="True"
+                     Height="80" Grid.Row="5" Grid.Column="1" />
+
+            <!-- Created At -->
+            <TextBlock Text="Created:" VerticalAlignment="Center" Grid.Row="6" Grid.Column="0" />
+            <TextBox x:Name="txtCreatedAt" IsReadOnly="True" Grid.Row="6" Grid.Column="1" />
+
+            <!-- Updated At -->
+            <TextBlock Text="Updated:" VerticalAlignment="Center" Grid.Row="7" Grid.Column="0" />
+            <TextBox x:Name="txtUpdatedAt" IsReadOnly="True" Grid.Row="7" Grid.Column="1" />
+        </Grid>
+
+        <!-- Bottom buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="10"
+                    HorizontalAlignment="Right" Margin="0,15,0,0">
+            <Button x:Name="btnFind" Content="Find..." Click="BtnFind_Click" />
+            <Button x:Name="btnSelect" Content="Select" IsEnabled="False"
+                    Click="BtnSelect_Click" />
+            <Button Content="Close" Click="BtnClose_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

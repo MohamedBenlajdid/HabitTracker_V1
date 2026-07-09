@@ -1,0 +1,83 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.Views.HabitLogV"
+        Title="Habit Log Details"
+        Width="420"
+        Height="400"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+    <Grid Margin="20"
+          RowDefinitions="Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto">
+
+        <!-- Find Log button (only visible when no initial ID) -->
+        <StackPanel Grid.Row="0"
+                    x:Name="pnlFind"
+                    IsVisible="True"
+                    Margin="0,0,0,15">
+            <Button Content="Find Log..."
+                    Width="100"
+                    Click="FindLog_Click"/>
+        </StackPanel>
+
+        <!-- Details panel (hidden until log loaded) -->
+        <StackPanel Grid.Row="1"
+                    x:Name="pnlDetails"
+                    IsVisible="False"
+                    Spacing="5">
+
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <TextBlock Text="Log ID:" FontWeight="Bold" Width="100"/>
+                <TextBlock x:Name="txtHabitLogID"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <TextBlock Text="Habit:" FontWeight="Bold" Width="100"/>
+                <TextBlock x:Name="txtHabitName"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <TextBlock Text="Date:" FontWeight="Bold" Width="100"/>
+                <TextBlock x:Name="txtLogDate"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <TextBlock Text="Completed:" FontWeight="Bold" Width="100"/>
+                <CheckBox x:Name="chkCompleted" IsEnabled="False"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <TextBlock Text="Completed At:" FontWeight="Bold" Width="100"/>
+                <TextBlock x:Name="txtCompletedAt"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <TextBlock Text="Notes:" FontWeight="Bold" Width="100"/>
+                <TextBlock x:Name="txtNotes" TextWrapping="Wrap" MaxWidth="250"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <TextBlock Text="Created At:" FontWeight="Bold" Width="100"/>
+                <TextBlock x:Name="txtCreatedAt"/>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- Error message -->
+        <TextBlock Grid.Row="2"
+                   x:Name="lblError"
+                   Foreground="Red"
+                   TextWrapping="Wrap"
+                   IsVisible="False"
+                   Margin="0,10,0,0"/>
+
+        <!-- Close button -->
+        <StackPanel Grid.Row="3"
+                    HorizontalAlignment="Right"
+                    Margin="0,15,0,0">
+            <Button Content="Close"
+                    Width="90"
+                    Click="Close_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Window>

@@ -1,0 +1,53 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.Views.HabitCategoryF"
+        Title="Find Habit Category"
+        Width="500"
+        Height="480"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+    <Grid Margin="20"
+          RowDefinitions="Auto,Auto,*,Auto,Auto">
+
+        <!-- Search label -->
+        <TextBlock Grid.Row="0"
+                   Text="Search by Name"
+                   FontWeight="Bold"
+                   Margin="0,0,0,5"/>
+
+        <!-- Search box -->
+        <TextBox Grid.Row="1"
+                 x:Name="txtSearch"
+                 Watermark="Type part of a category name..."
+                 Margin="0,0,0,15" />
+
+        <!-- List of categories – populated manually -->
+        <ListBox Grid.Row="2"
+                 x:Name="lstCategories"
+                 Margin="0,0,0,15">
+            <!-- No ItemTemplate, we'll build items in code-behind -->
+        </ListBox>
+
+        <!-- Error message -->
+        <TextBlock Grid.Row="3"
+                   x:Name="lblError"
+                   Foreground="Red"
+                   TextWrapping="Wrap"
+                   IsVisible="False"
+                   Margin="0,0,0,15"/>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="4"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Spacing="10">
+            <Button Content="Select"
+                    Width="90"
+                    Click="Select_Click" />
+            <Button Content="Cancel"
+                    Width="90"
+                    Click="Cancel_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

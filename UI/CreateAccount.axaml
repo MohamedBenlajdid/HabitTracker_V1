@@ -1,0 +1,34 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.CreateAccountWindow"
+        Title="Create Account"
+        SizeToContent="WidthAndHeight"
+        Background="Transparent"
+        WindowStartupLocation="CenterScreen">
+
+    <Border Padding="30" Background="White" CornerRadius="15">
+        <StackPanel Spacing="15" Width="350">
+            <TextBlock Text="Create Account" FontSize="24" FontWeight="Bold"/>
+
+            <TextBox Name="txtFirstName" PlaceholderText="First name"/>
+            <TextBox Name="txtLastName" PlaceholderText="Last name"/>
+            <TextBox Name="txtEmail" PlaceholderText="Email"/>
+            <TextBox Name="txtPassword" PasswordChar="*" PlaceholderText="Password"/>
+            <TextBox Name="txtConfirmPassword" PasswordChar="*" PlaceholderText="Confirm password"/>
+
+            <TextBlock Name="lblError"
+                       Foreground="Red"
+                       IsVisible="False"
+                       TextWrapping="Wrap"/>
+
+            <Button Content="Create Account" Click="btnCreateAccount_Click"
+                    Background="{DynamicResource SystemAccentBrush}" Foreground="White"/>
+
+            <Button Content="Already have an account? Login"
+                    Background="Transparent"
+                    Foreground="DodgerBlue"
+                    HorizontalAlignment="Center"
+                    Click="btnLogin_Click"/>
+        </StackPanel>
+    </Border>
+</Window>

@@ -1,0 +1,46 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="HabitTracker.UI.Windows.JournalCUWindow"
+        Title="Journal Entry"
+        Width="500" Height="450"
+        WindowStartupLocation="CenterOwner">
+    <Grid RowDefinitions="Auto,*,Auto" Margin="15">
+        <!-- Form fields -->
+        <StackPanel Spacing="10" Grid.Row="0">
+            <!-- Title -->
+            <TextBlock Text="Title:" FontWeight="Bold" />
+            <TextBox x:Name="txtTitle" Watermark="Enter title" />
+
+            <!-- Entry Date -->
+            <TextBlock Text="Date:" FontWeight="Bold" />
+            <DatePicker x:Name="dpEntryDate" />
+
+            <!-- Mood Selection -->
+            <TextBlock Text="Mood:" FontWeight="Bold" />
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button x:Name="btnSelectMood" Content="Select Mood" Click="BtnSelectMood_Click" />
+                <TextBlock x:Name="txtMoodDisplay" VerticalAlignment="Center" FontSize="14" />
+            </StackPanel>
+
+            <!-- Content -->
+            <TextBlock Text="Content:" FontWeight="Bold" />
+            <TextBox x:Name="txtContent" Watermark="Write your thoughts..."
+                     TextWrapping="Wrap" AcceptsReturn="True"
+                     Height="120" />
+        </StackPanel>
+
+        <!-- Error message -->
+        <TextBlock x:Name="txtError" Grid.Row="1" Foreground="Red" Margin="0,10" TextWrapping="Wrap" />
+
+        <!-- Action buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="10" HorizontalAlignment="Right">
+            <Button x:Name="btnManageTags" Content="Manage Tags" Click="BtnManageTags_Click"
+                    IsVisible="False" />
+            <Button x:Name="btnSave" Content="Save" Click="BtnSave_Click" />
+            <Button Content="Cancel" Click="BtnCancel_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

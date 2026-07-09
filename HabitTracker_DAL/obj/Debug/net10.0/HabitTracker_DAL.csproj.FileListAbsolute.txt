@@ -1,0 +1,13 @@
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/bin/Debug/net10.0/HabitTracker_DAL.deps.json
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/bin/Debug/net10.0/HabitTracker_DAL.dll
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/bin/Debug/net10.0/HabitTracker_DAL.pdb
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/bin/Debug/net10.0/HabitTracker_Models.dll
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/bin/Debug/net10.0/HabitTracker_Models.pdb
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/obj/Debug/net10.0/HabitTracker_DAL.csproj.AssemblyReference.cache
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/obj/Debug/net10.0/HabitTracker_DAL.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/obj/Debug/net10.0/HabitTracker_DAL.csproj.CoreCompileInputs.cache
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/obj/Debug/net10.0/HabitTra.AD011D84.Up2Date
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/obj/Debug/net10.0/HabitTracker_DAL.dll
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/obj/Debug/net10.0/refint/HabitTracker_DAL.dll
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/obj/Debug/net10.0/HabitTracker_DAL.pdb
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_DAL/obj/Debug/net10.0/ref/HabitTracker_DAL.dll

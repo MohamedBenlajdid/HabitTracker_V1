@@ -1,0 +1,25 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.Views.HabitF"
+        Title="Find Habit"
+        Width="500"
+        Height="480"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+    <Grid Margin="20"
+          RowDefinitions="Auto,Auto,*,Auto,Auto">
+
+        <TextBlock Grid.Row="0" Text="Search by Name" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="1" x:Name="txtSearch" Watermark="Type a habit name..." Margin="0,0,0,15"/>
+
+        <ListBox Grid.Row="2" x:Name="lstHabits" Margin="0,0,0,15"/>
+
+        <TextBlock Grid.Row="3" x:Name="lblError" Foreground="Red" TextWrapping="Wrap" IsVisible="False" Margin="0,0,0,15"/>
+
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10">
+            <Button Content="Select" Width="90" Click="Select_Click"/>
+            <Button Content="Cancel" Width="90" Click="Cancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

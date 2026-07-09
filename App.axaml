@@ -1,0 +1,17 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="HabitTracker.App">
+
+    <Application.Styles>
+
+        <FluentTheme/>
+
+        <StyleInclude Source="avares://HabitTracker/Styles/Colors.axaml"/>
+        <StyleInclude Source="avares://HabitTracker/Styles/Buttons.axaml"/>
+        <StyleInclude Source="avares://HabitTracker/Styles/Text.axaml"/>
+        <StyleInclude Source="avares://HabitTracker/Styles/Cards.axaml"/>
+        <StyleInclude Source="avares://HabitTracker/Styles/Inputs.axaml"/>
+
+    </Application.Styles>
+
+</Application>

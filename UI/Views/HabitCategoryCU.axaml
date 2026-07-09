@@ -1,0 +1,84 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.Views.HabitCategoryCU"
+        Title="Habit Category"
+        Width="420"
+        Height="380"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+    <Grid Margin="20"
+          RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto">
+
+        <!-- Category Name -->
+        <TextBlock Grid.Row="0"
+                   Text="Category Name"
+                   FontWeight="Bold"
+                   Margin="0,0,0,5"/>
+
+        <TextBox Grid.Row="1"
+                 x:Name="txtName"
+                 Watermark="e.g. Reading"
+                 Margin="0,0,0,15"/>
+
+        <!-- Icon -->
+        <TextBlock Grid.Row="2"
+                   Text="Icon"
+                   FontWeight="Bold"
+                   Margin="0,0,0,5"/>
+
+        <TextBox Grid.Row="3"
+                 x:Name="txtIcon"
+                 Watermark="e.g. icon-reading"
+                 Margin="0,0,0,15"/>
+
+        <!-- Color -->
+        <TextBlock Grid.Row="4"
+                   Text="Color (Hex)"
+                   FontWeight="Bold"
+                   Margin="0,0,0,5"/>
+
+        <StackPanel Grid.Row="5"
+                    Orientation="Horizontal"
+                    Spacing="10"
+                    Margin="0,0,0,15">
+
+            <TextBox x:Name="txtColor"
+                     Width="180"
+                     Watermark="#4A90D9"/>
+
+            <Border x:Name="colorPreview"
+                    Width="28"
+                    Height="28"
+                    CornerRadius="4"
+                    BorderBrush="Gray"
+                    BorderThickness="1"/>
+        </StackPanel>
+
+        <!-- Error Message -->
+        <TextBlock Grid.Row="6"
+                   x:Name="lblError"
+                   Foreground="Red"
+                   TextWrapping="Wrap"
+                   IsVisible="False"
+                   Margin="0,0,0,15"/>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="7"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Spacing="10">
+
+            <Button Content="Save"
+                    Width="90"
+                    Click="Save_Click"/>
+
+            <Button Content="Cancel"
+                    Width="90"
+                    Click="Cancel_Click"/>
+
+        </StackPanel>
+
+    </Grid>
+
+</Window>

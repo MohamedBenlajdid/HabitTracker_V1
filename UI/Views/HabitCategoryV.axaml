@@ -1,0 +1,97 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.Views.HabitCategoryV"
+        Title="View Habit Category"
+        Width="420"
+        Height="380"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+    <Grid Margin="20"
+          RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto">
+
+        <!-- Header -->
+        <TextBlock Grid.Row="0"
+                   Text="Category Details"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   Margin="0,0,0,15"/>
+
+        <!-- Find Button -->
+        <Button Grid.Row="1"
+                Content="Find by Name..."
+                Width="140"
+                HorizontalAlignment="Left"
+                Margin="0,0,0,15"
+                Click="Find_Click"/>
+
+        <!-- ID -->
+        <TextBlock Grid.Row="2"
+                   Text="ID"
+                   FontWeight="Bold"
+                   Margin="0,0,0,2"/>
+        <TextBlock Grid.Row="3"
+                   x:Name="txtId"
+                   Text="-"
+                   Margin="0,0,0,15"
+                   FontSize="14"/>
+
+        <!-- Name -->
+        <TextBlock Grid.Row="4"
+                   Text="Name"
+                   FontWeight="Bold"
+                   Margin="0,0,0,2"/>
+        <TextBlock Grid.Row="5"
+                   x:Name="txtName"
+                   Text="-"
+                   Margin="0,0,0,15"
+                   FontSize="14"/>
+
+        <!-- Icon -->
+        <TextBlock Grid.Row="6"
+                   Text="Icon"
+                   FontWeight="Bold"
+                   Margin="0,0,0,2"/>
+        <TextBlock Grid.Row="7"
+                   x:Name="txtIcon"
+                   Text="-"
+                   Margin="0,0,0,15"
+                   FontSize="14"/>
+
+        <!-- Color (with preview) -->
+        <TextBlock Grid.Row="8"
+                   Text="Color"
+                   FontWeight="Bold"
+                   Margin="0,0,0,2"/>
+        <StackPanel Grid.Row="9"
+                    Orientation="Horizontal"
+                    Spacing="10"
+                    Margin="0,0,0,15">
+            <TextBlock x:Name="txtColor"
+                       Text="-"
+                       VerticalAlignment="Center"
+                       FontSize="14"/>
+            <Border x:Name="colorPreview"
+                    Width="28"
+                    Height="28"
+                    CornerRadius="4"
+                    BorderBrush="Gray"
+                    BorderThickness="1"/>
+        </StackPanel>
+
+        <!-- Error label -->
+        <TextBlock Grid.Row="10"
+                   x:Name="lblError"
+                   Foreground="Red"
+                   TextWrapping="Wrap"
+                   IsVisible="False"
+                   Margin="0,0,0,15"/>
+
+        <!-- Close button -->
+        <Button Grid.Row="11"
+                Content="Close"
+                Width="90"
+                HorizontalAlignment="Right"
+                Click="Close_Click"/>
+    </Grid>
+</Window>

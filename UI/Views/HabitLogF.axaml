@@ -1,0 +1,100 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.Views.HabitLogF"
+        x:CompileBindings="False"
+        Title="Select Habit Log"
+        Width="700"
+        Height="450"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+    <Grid Margin="20"
+          RowDefinitions="Auto, Auto, *, Auto">
+
+        <!-- Filter panel -->
+        <StackPanel Grid.Row="0"
+                    Orientation="Horizontal"
+                    Spacing="10"
+                    Margin="0,0,0,10">
+            <TextBlock Text="Date:" VerticalAlignment="Center" FontWeight="Bold"/>
+            <DatePicker x:Name="dpLogDate"
+                        Width="150"/>
+            <Button Content="Load"
+                    Width="70"
+                    Click="Load_Click"/>
+        </StackPanel>
+
+        <!-- Error message -->
+        <TextBlock Grid.Row="1"
+                   x:Name="lblError"
+                   Foreground="Red"
+                   TextWrapping="Wrap"
+                   IsVisible="False"
+                   Margin="0,0,0,8"/>
+
+        <!-- Table container -->
+        <ScrollViewer Grid.Row="2">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- Header row -->
+                <Grid Grid.Row="0"
+                      ColumnDefinitions="60, *, 100, *, 70"
+                      Margin="0,0,0,5">
+                    <TextBlock Grid.Column="0" Text="Log ID" FontWeight="Bold"/>
+                    <TextBlock Grid.Column="1" Text="Habit" FontWeight="Bold"/>
+                    <TextBlock Grid.Column="2" Text="Completed" FontWeight="Bold"/>
+                    <TextBlock Grid.Column="3" Text="Notes" FontWeight="Bold"/>
+                    <TextBlock Grid.Column="4" Text="" />
+                </Grid>
+
+                <!-- Data rows -->
+                <ItemsControl Grid.Row="1"
+                              x:Name="itemsControl">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Grid ColumnDefinitions="60, *, 100, *, 70"
+                                  Margin="0,2">
+                                <TextBlock Grid.Column="0"
+                                           Text="{Binding HabitLogID}"
+                                           VerticalAlignment="Center"/>
+                                <TextBlock Grid.Column="1"
+                                           Text="{Binding HabitName}"
+                                           VerticalAlignment="Center"/>
+                                <CheckBox Grid.Column="2"
+                                          IsChecked="{Binding Completed}"
+                                          IsEnabled="False"
+                                          VerticalAlignment="Center"/>
+                                <TextBlock Grid.Column="3"
+                                           Text="{Binding Notes}"
+                                           TextWrapping="NoWrap"
+                                           VerticalAlignment="Center"/>
+                                <Button Grid.Column="4"
+                                        Content="Select"
+                                        Width="60"
+                                        Height="25"
+                                        Click="Select_Click"
+                                        Tag="{Binding HabitLogID}"/>
+                            </Grid>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </Grid>
+        </ScrollViewer>
+
+        <!-- Bottom buttons -->
+        <StackPanel Grid.Row="3"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Spacing="10"
+                    Margin="0,15,0,0">
+            <Button Content="Cancel"
+                    Width="90"
+                    Click="Cancel_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Window>

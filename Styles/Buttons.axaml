@@ -1,0 +1,25 @@
+<Styles xmlns="https://github.com/avaloniaui">
+
+    <Style Selector="Button.PrimaryButton">
+
+        <Setter Property="Background"
+                Value="{DynamicResource PrimaryBrush}"/>
+
+        <Setter Property="Foreground"
+                Value="White"/>
+
+        <Setter Property="CornerRadius"
+                Value="8"/>
+
+        <Setter Property="Padding"
+                Value="18,8"/>
+
+        <Setter Property="FontWeight"
+                Value="SemiBold"/>
+
+        <Setter Property="HorizontalAlignment"
+                Value="Center"/>
+
+    </Style>
+
+</Styles>

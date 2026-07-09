@@ -1,0 +1,26 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Styles.Resources>
+
+        <SolidColorBrush x:Key="PrimaryBrush"
+                         Color="#4A90D9"/>
+
+        <SolidColorBrush x:Key="PrimaryDarkBrush"
+                         Color="#2C3E50"/>
+
+        <SolidColorBrush x:Key="BackgroundBrush"
+                         Color="#F5F5F5"/>
+
+        <SolidColorBrush x:Key="CardBrush"
+                         Color="White"/>
+
+        <SolidColorBrush x:Key="BorderBrush"
+                         Color="#DDDDDD"/>
+
+        <SolidColorBrush x:Key="GrayBrush"
+                         Color="Gray"/>
+
+    </Styles.Resources>
+
+</Styles>

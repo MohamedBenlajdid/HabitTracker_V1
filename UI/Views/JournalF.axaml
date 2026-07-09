@@ -1,0 +1,35 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="HabitTracker.UI.Windows.JournalF"
+        Title="Find Journal Entry"
+        Width="550" Height="450"
+        WindowStartupLocation="CenterOwner">
+    <Grid RowDefinitions="Auto,*,Auto" Margin="15">
+        <!-- Filter row -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="8">
+            <ComboBox x:Name="cmbFilterField" Width="120">
+                <ComboBoxItem Content="Title" />
+                <ComboBoxItem Content="Content" />
+                <ComboBoxItem Content="Date (yyyy-MM-dd)" />
+                <ComboBoxItem Content="Mood" />
+            </ComboBox>
+            <TextBox x:Name="txtFilterValue" Watermark="Filter text..." Width="200" />
+            <Button x:Name="btnFind" Content="Find" Click="BtnFind_Click" />
+            <Button x:Name="btnRefresh" Content="Refresh" Click="BtnRefresh_Click" />
+        </StackPanel>
+
+        <!-- Results list -->
+        <ListBox x:Name="lstEntries" Grid.Row="1" Margin="0,10"
+                 SelectionChanged="LstEntries_SelectionChanged" />
+
+        <!-- Bottom buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10">
+            <Button x:Name="btnSelect" Content="Select" IsEnabled="False"
+                    Click="BtnSelect_Click" />
+            <Button Content="Cancel" Click="BtnCancel_Click" />
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,9 @@
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_Models/bin/Debug/net10.0/HabitTracker_Models.deps.json
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_Models/bin/Debug/net10.0/HabitTracker_Models.dll
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_Models/bin/Debug/net10.0/HabitTracker_Models.pdb
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_Models/obj/Debug/net10.0/HabitTracker_Models.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_Models/obj/Debug/net10.0/HabitTracker_Models.csproj.CoreCompileInputs.cache
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_Models/obj/Debug/net10.0/HabitTracker_Models.dll
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_Models/obj/Debug/net10.0/refint/HabitTracker_Models.dll
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_Models/obj/Debug/net10.0/HabitTracker_Models.pdb
+/Users/macbookpro/Projects/HabitTracker/HabitTracker_Models/obj/Debug/net10.0/ref/HabitTracker_Models.dll

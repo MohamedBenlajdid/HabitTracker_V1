@@ -1,0 +1,70 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="HabitTracker.UI.Windows.JournalingSessionManagement"
+        Title="Journaling Hub"
+        Width="650" Height="480"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+    <Grid RowDefinitions="Auto,*" Margin="20">
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#3F51B5" CornerRadius="8" Padding="15" Margin="0,0,0,15">
+            <StackPanel>
+                <TextBlock x:Name="txtUserEmail" FontSize="18" FontWeight="Bold" Foreground="White" />
+                <TextBlock x:Name="txtDateTime" FontSize="14" Foreground="#E0E0E0" Margin="0,5,0,0" />
+            </StackPanel>
+        </Border>
+
+        <!-- Content: groups of buttons -->
+        <ScrollViewer Grid.Row="1">
+            <WrapPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <!-- ============= MOOD GROUP ============= -->
+                <Border Background="White" CornerRadius="8" Padding="15" Margin="8"
+                        Width="180" BoxShadow="0 2 4 #40000000">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="😊 Mood" FontSize="16" FontWeight="Bold" 
+                                   Foreground="#3F51B5" HorizontalAlignment="Center" />
+                        <Button x:Name="btnMoodCreate" Content="➕ Create" 
+                                Click="BtnMoodCreate_Click" />
+                        <Button x:Name="btnMoodFind" Content="🔍 Find" 
+                                Click="BtnMoodFind_Click" />
+                        <Button x:Name="btnMoodView" Content="👁 View" 
+                                Click="BtnMoodView_Click" />
+                    </StackPanel>
+                </Border>
+
+                <!-- ============= JOURNAL GROUP ============= -->
+                <Border Background="White" CornerRadius="8" Padding="15" Margin="8"
+                        Width="180" BoxShadow="0 2 4 #40000000">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="📓 Journal" FontSize="16" FontWeight="Bold" 
+                                   Foreground="#3F51B5" HorizontalAlignment="Center" />
+                        <Button x:Name="btnJournalCreate" Content="➕ New Entry" 
+                                Click="BtnJournalCreate_Click" />
+                        <Button x:Name="btnJournalFind" Content="🔍 Find Entry" 
+                                Click="BtnJournalFind_Click" />
+                        <Button x:Name="btnJournalView" Content="👁 View Entry" 
+                                Click="BtnJournalView_Click" />
+                    </StackPanel>
+                </Border>
+
+                <!-- ============= TAG GROUP ============= -->
+                <Border Background="White" CornerRadius="8" Padding="15" Margin="8"
+                        Width="180" BoxShadow="0 2 4 #40000000">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="🏷 Tags" FontSize="16" FontWeight="Bold" 
+                                   Foreground="#3F51B5" HorizontalAlignment="Center" />
+                        <Button x:Name="btnTagCreate" Content="➕ New Tag" 
+                                Click="BtnTagCreate_Click" />
+                        <Button x:Name="btnTagFind" Content="🔍 Find Tag" 
+                                Click="BtnTagFind_Click" />
+                        <Button x:Name="btnTagView" Content="👁 View Tag" 
+                                Click="BtnTagView_Click" />
+                    </StackPanel>
+                </Border>
+            </WrapPanel>
+        </ScrollViewer>
+    </Grid>
+</Window>

@@ -1,0 +1,94 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="HabitTracker.UI.Views.HabitCategoryManagement"
+        Title="📁 Habit Category Management"
+        Width="700"
+        Height="480"
+        Background="#F5F5F5"
+        WindowStartupLocation="CenterOwner">
+
+    
+
+    <Grid Margin="30"
+          RowDefinitions="Auto,*">
+
+        <TextBlock Grid.Row="0"
+                   Text="Manage Habit Categories"
+                   Classes="header"/>
+
+        <WrapPanel Grid.Row="1"
+                   Orientation="Horizontal"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center">
+
+            <!-- Create / Update -->
+            <Border Classes="card">
+                <StackPanel Spacing="10"
+                            VerticalAlignment="Center">
+
+                    <TextBlock Text="✏️"
+                               Classes="cardIcon"/>
+
+                    <TextBlock Text="Create / Update"
+                               Classes="cardTitle"/>
+
+                    <TextBlock
+                        Text="Add a new habit category or modify an existing one."
+                        Classes="cardDesc"/>
+
+                    <Button Content="Open Editor"
+                            Classes="cardButton"
+                            Click="OpenCU_Click"/>
+
+                </StackPanel>
+            </Border>
+
+            <!-- View -->
+            <Border Classes="card">
+                <StackPanel Spacing="10"
+                            VerticalAlignment="Center">
+
+                    <TextBlock Text="👁️"
+                               Classes="cardIcon"/>
+
+                    <TextBlock Text="View Details"
+                               Classes="cardTitle"/>
+
+                    <TextBlock
+                        Text="Display the details of an existing category in read-only mode."
+                        Classes="cardDesc"/>
+
+                    <Button Content="Open Viewer"
+                            Classes="cardButton"
+                            Click="OpenView_Click"/>
+
+                </StackPanel>
+            </Border>
+
+            <!-- Find -->
+            <Border Classes="card">
+                <StackPanel Spacing="10"
+                            VerticalAlignment="Center">
+
+                    <TextBlock Text="🔍"
+                               Classes="cardIcon"/>
+
+                    <TextBlock Text="Find Category"
+                               Classes="cardTitle"/>
+
+                    <TextBlock
+                        Text="Search for a category by its name, ID, or other criteria."
+                        Classes="cardDesc"/>
+
+                    <Button Content="Open Finder"
+                            Classes="cardButton"
+                            Click="OpenFind_Click"/>
+
+                </StackPanel>
+            </Border>
+
+        </WrapPanel>
+
+    </Grid>
+
+</Window>

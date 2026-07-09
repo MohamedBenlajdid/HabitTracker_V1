@@ -1,0 +1,39 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="HabitTracker.UI.Windows.TagV"
+        Title="Tag Viewer"
+        Width="350" Height="260"
+        WindowStartupLocation="CenterOwner">
+    <Grid RowDefinitions="Auto,*,Auto" Margin="15">
+        <!-- Header -->
+        <TextBlock Text="Tag Details" FontSize="16" FontWeight="Bold"
+                   Grid.Row="0" Margin="0,0,0,15" />
+
+        <!-- Fields (2-column grid) -->
+        <Grid Grid.Row="1" ColumnDefinitions="80,*" RowDefinitions="Auto,Auto,Auto" RowSpacing="8">
+            <!-- Tag ID -->
+            <TextBlock Text="Tag ID:" VerticalAlignment="Center" Grid.Row="0" Grid.Column="0" />
+            <TextBox x:Name="txtTagId" IsReadOnly="True" Grid.Row="0" Grid.Column="1" />
+
+            <!-- Name -->
+            <TextBlock Text="Name:" VerticalAlignment="Center" Grid.Row="1" Grid.Column="0" />
+            <TextBox x:Name="txtName" IsReadOnly="True" Grid.Row="1" Grid.Column="1" />
+
+            <!-- Created At -->
+            <TextBlock Text="Created:" VerticalAlignment="Center" Grid.Row="2" Grid.Column="0" />
+            <TextBox x:Name="txtCreatedAt" IsReadOnly="True" Grid.Row="2" Grid.Column="1" />
+        </Grid>
+
+        <!-- Bottom buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="10"
+                    HorizontalAlignment="Right" Margin="0,15,0,0">
+            <Button x:Name="btnFind" Content="Find..." Click="BtnFind_Click" />
+            <Button x:Name="btnSelect" Content="Select" IsEnabled="False"
+                    Click="BtnSelect_Click" />
+            <Button Content="Close" Click="BtnClose_Click" />
+        </StackPanel>
+    </Grid>
+</Window>
